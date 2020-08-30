@@ -14,5 +14,9 @@ Table of Contents
 ## Workflow Overview
 
 ### New Language Launch Process
+1. Create associated documentation page 
+    * Translate the get setup and making contributions sections if desired
+    * Establish terms glossary
+       + This [table generator](https://www.tablesgenerator.com/markdown_tables) may be useful in starting this section
 
 ## Making Contributions
