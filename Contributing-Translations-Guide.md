@@ -18,5 +18,11 @@ Table of Contents
     * Translate the get setup and making contributions sections if desired
     * Establish terms glossary
        + This [table generator](https://www.tablesgenerator.com/markdown_tables) may be useful in starting this section
+2. Translate the Core Pages
+    * Includes the Home page, others in the root and modding pages.
+    * Mapping and Modding Sections are not required for launch but, are nice to haves even if partially built.
+3. Review and Approve Core Content
+4. Notify a Staff Member for Launch
+    * Once approved the language will be available in the language drop down for others to see!
 
 ## Making Contributions
