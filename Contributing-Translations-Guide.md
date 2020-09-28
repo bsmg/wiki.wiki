@@ -11,7 +11,7 @@ Table of Contents
 
 ## Get Setup
 ### Working Environment
-There are 2 ways to contribute, locally on your computer using git or directly via Github. This section will only cover how to contribute directly via Github. See the [Crash Course](https://docs.google.com/document/d/1r6IP6l3uo8rc__GxfLkpaToxheeXotdYaKEj3oWB2js/edit?usp=sharing) for information on how to setup locally on your computer and [these steps](https://github.com/bsmg/wiki#-development if you want to run a local copy for previewing using the local setup.
+There are 2 ways to contribute, locally on your computer using git or directly via Github. This section will only cover how to contribute directly via Github. See the [Crash Course](https://docs.google.com/document/d/1r6IP6l3uo8rc__GxfLkpaToxheeXotdYaKEj3oWB2js/edit?usp=sharing) for information on how to setup locally on your computer and [these steps](https://github.com/bsmg/wiki#-development) if you want to run a local copy for previewing using the local setup.
 
 1. Locate a page to translate either from the repository or via the project for your language [Link to Project](https://github.com/bsmg/wiki/projects/) and then click on it to get to the [page overview](https://imgur.com/rlvhUro).
   * Pages are stored under the [Wiki Folder](https://imgur.com/7WDa29o) > [Language Code](https://imgur.com/U3gHjuY)
